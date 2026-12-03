@@ -4,6 +4,8 @@ public class BerryCollector : MonoBehaviour
 {
     public int berryCount;
     public int maxBerry;
+
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

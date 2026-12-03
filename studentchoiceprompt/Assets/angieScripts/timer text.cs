@@ -1,0 +1,45 @@
+using JetBrains.Annotations;
+using TMPro;
+using UnityEngine;
+using UnityEngine.SocialPlatforms.Impl;
+
+public class timertext : MonoBehaviour
+{
+    public float score = 0f;
+    public float gameTimer = 180f;
+    public TextMeshProUGUI timeText;
+    public TextMeshProUGUI berrycountText;
+    public GameObject myPlayer;
+    public GameObject PickupBerry;
+
+
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        berrycountText.text = score.ToString("0");
+        timeText.text = gameTimer.ToString("0.00");
+
+        if (gameTimer > 0)
+        {
+            gameTimer -= Time.deltaTime;
+            if (gameTimer <= 0)
+            {
+                myPlayer.SetActive(false);
+                Debug.Log("GAME OVER");
+            }
+        }
+    }
+
+    public void AddScore(float amount)
+    {
+        score += amount;
+    }
+}

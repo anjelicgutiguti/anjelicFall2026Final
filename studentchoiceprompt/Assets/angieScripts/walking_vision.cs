@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class walking_vision : MonoBehaviour
 {
-    public float speed = 5.0f;
+    public float speed = 10.0f;
 
     public float sensitivity = 2.0f;
 

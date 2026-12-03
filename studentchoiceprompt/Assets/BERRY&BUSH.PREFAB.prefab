@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 4068984630336813542}
   - component: {fileID: 4393274375588782488}
   - component: {fileID: 1892890118276276207}
-  - component: {fileID: 7381049415062616930}
   - component: {fileID: 1962639809634622765}
   - component: {fileID: 3727797845884142365}
   m_Layer: 0
@@ -89,23 +88,6 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!111 &7381049415062616930
-Animation:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 813209436111359852}
-  m_Enabled: 1
-  serializedVersion: 4
-  m_Animation: {fileID: 7400000, guid: b143a1f69301b6b44b01202df73bf28f, type: 2}
-  m_Animations:
-  - {fileID: 7400000, guid: b143a1f69301b6b44b01202df73bf28f, type: 2}
-  m_WrapMode: 0
-  m_PlayAutomatically: 1
-  m_AnimatePhysics: 0
-  m_UpdateMode: 0
-  m_CullingType: 0
 --- !u!64 &1962639809634622765
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -151,7 +133,6 @@ GameObject:
   - component: {fileID: 4611636047147181009}
   - component: {fileID: 4672028607273732924}
   - component: {fileID: 912334805176774468}
-  - component: {fileID: 1830386862299936092}
   - component: {fileID: 1017624338298154553}
   - component: {fileID: 35337273580837206}
   m_Layer: 0
@@ -229,23 +210,6 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!111 &1830386862299936092
-Animation:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5428420359697879631}
-  m_Enabled: 1
-  serializedVersion: 4
-  m_Animation: {fileID: 7400000, guid: b143a1f69301b6b44b01202df73bf28f, type: 2}
-  m_Animations:
-  - {fileID: 7400000, guid: b143a1f69301b6b44b01202df73bf28f, type: 2}
-  m_WrapMode: 0
-  m_PlayAutomatically: 1
-  m_AnimatePhysics: 0
-  m_UpdateMode: 0
-  m_CullingType: 0
 --- !u!64 &1017624338298154553
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -291,7 +255,6 @@ GameObject:
   - component: {fileID: 2296588931013990524}
   - component: {fileID: 6993942919055558192}
   - component: {fileID: 1612410040488158435}
-  - component: {fileID: 524148025705215303}
   - component: {fileID: 4745089086140477096}
   - component: {fileID: 2928166968841548678}
   m_Layer: 0
@@ -369,23 +332,6 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!111 &524148025705215303
-Animation:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7079202215017648567}
-  m_Enabled: 1
-  serializedVersion: 4
-  m_Animation: {fileID: 7400000, guid: b143a1f69301b6b44b01202df73bf28f, type: 2}
-  m_Animations:
-  - {fileID: 7400000, guid: b143a1f69301b6b44b01202df73bf28f, type: 2}
-  m_WrapMode: 0
-  m_PlayAutomatically: 1
-  m_AnimatePhysics: 0
-  m_UpdateMode: 0
-  m_CullingType: 0
 --- !u!64 &4745089086140477096
 MeshCollider:
   m_ObjectHideFlags: 0
