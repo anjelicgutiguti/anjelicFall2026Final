@@ -10,25 +10,25 @@ public class timertext : MonoBehaviour
     public TextMeshProUGUI timeText;
     public TextMeshProUGUI berrycountText;
     public GameObject myPlayer;
-    public GameObject PickupBerry;
-
+    public BerryCollector bc;
+    public berry berry; 
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-
+   
 
     }
 
     // Update is called once per frame
     void Update()
     {
-        berrycountText.text = score.ToString("0");
+        berrycountText.text = score.ToString("0"); 
         timeText.text = gameTimer.ToString("0.00");
 
         if (gameTimer > 0)
-        {
+        { 
             gameTimer -= Time.deltaTime;
             if (gameTimer <= 0)
             {
@@ -38,8 +38,9 @@ public class timertext : MonoBehaviour
         }
     }
 
-    public void AddScore(float amount)
+    public void AddScore(float amount) 
     {
         score += amount;
+        bc.berryCount += (int)amount; // Update the berry count in the BerryCollector script
     }
 }
