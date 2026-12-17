@@ -37,7 +37,6 @@ public class GameMenu : MonoBehaviour
 
     public void StartGame()
     {
-        Debug.Log("Game Start clicked");
 
         startMenu.SetActive(false);
 
@@ -49,7 +48,7 @@ public class GameMenu : MonoBehaviour
         entitySound.Play();
     }
 
-    public void GameOver(string reason)
+    public void GameOver()
     {
         
         
@@ -59,9 +58,7 @@ public class GameMenu : MonoBehaviour
 
         IsPlaying = false;
 
-        // REASON = TIME AND OR DEATH BY MONSTER
-
-        deathMessage.text = reason;
+   
         gameOverMenu.SetActive(true);
 
         Time.timeScale = 0f;

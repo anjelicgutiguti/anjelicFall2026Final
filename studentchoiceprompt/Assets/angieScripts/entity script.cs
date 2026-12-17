@@ -28,7 +28,7 @@ public class entityscript : MonoBehaviour
         if (other.CompareTag("Player") && !isDead)
         {
             isDead = true;
-            menu.GameOver("YOU DIED");
+            menu.GameOver();
         }
     }
 }
