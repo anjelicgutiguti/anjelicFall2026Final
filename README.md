@@ -9,3 +9,14 @@ The berries aren't spawning on all the bushes, and not all my trees are solid an
 
 What can you do differently next time?
 Be on time. And plan more thoroughly
+
+
+
+
+FIXED/CHANGED CAMERA 
+MOVEMENT ANIMATION/IDLE ANIMATION
+USE OF ACTUAL CHARACTER MODEL
+ENTITY HAS A MODEL AND HAS AN ANIMATION
+TREES CANNOT BE PHASED THROUGH
+AESTHETIC CHANGES 
+RADAR
