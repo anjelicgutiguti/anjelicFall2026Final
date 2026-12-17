@@ -12,11 +12,21 @@ public class GameMenu : MonoBehaviour
 
     public bool IsPlaying = false;
 
+    public AudioSource backgroundMusic;
+    public AudioSource soundEffects;
+
+    public AudioClip berrySound;
+    public AudioClip deathSound;
+    public AudioClip victorySound;
+    public AudioSource entitySound;
+
     void Start()
     {
         startMenu.SetActive(true);
         gameOverMenu.SetActive(false);
         victoryMenu.SetActive(false);
+
+        backgroundMusic.Play();
 
         IsPlaying = false;
         Time.timeScale = 0f;
@@ -36,12 +46,16 @@ public class GameMenu : MonoBehaviour
 
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
+        entitySound.Play();
     }
 
     public void GameOver(string reason)
     {
-        if (!IsPlaying)
-            return;
+        
+        
+        backgroundMusic.Stop();
+        soundEffects.PlayOneShot(deathSound);
+        entitySound.Stop();
 
         IsPlaying = false;
 
@@ -57,11 +71,13 @@ public class GameMenu : MonoBehaviour
     }
 
     public void Victory()
-    {
-        if (!IsPlaying)
-            return;
+    { 
 
         IsPlaying = false;
+
+        backgroundMusic.Stop();
+        soundEffects.PlayOneShot(victorySound);
+        entitySound.Stop();
 
         victoryMenu.SetActive(true);
 
@@ -79,5 +95,10 @@ public class GameMenu : MonoBehaviour
     public void QuitGame()
     {
         Application.Quit();
+    }
+
+    public void PlayBerrySound()
+    {
+        soundEffects.PlayOneShot(berrySound);
     }
 }

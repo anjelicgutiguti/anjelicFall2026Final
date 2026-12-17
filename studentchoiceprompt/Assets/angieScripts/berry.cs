@@ -11,17 +11,20 @@ public class berry : MonoBehaviour
     void Start()
     {
        tt = FindFirstObjectByType<timertext>();
+       tt.menu.PlayBerrySound();
     }
 
     void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player") && !isCollected) 
         {
+          
             isCollected = true;
-            Debug.Log("Berry collected!");
-            // Add code here to handle the collection of the berry, such as updating the player's score or inventory
-            Destroy(gameObject); // Destroy the berry object after collection
+   
+            Destroy(gameObject);
+            // Destroy the berry object after collection
             tt.score += 1; // Increment the score by 1 when the berry is collected
+            tt.menu.PlayBerrySound();
         }
         }
 // Update is called once per frame

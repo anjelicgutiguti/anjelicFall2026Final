@@ -7,6 +7,7 @@ public class entityscript : MonoBehaviour
     public float speed = 5f;
     public GameMenu menu;
 
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -22,20 +23,11 @@ public class entityscript : MonoBehaviour
         transform.position = Vector3.MoveTowards(transform.position, player.position, speed * Time.deltaTime);
         transform.rotation = Quaternion.LookRotation(player.position - transform.position);
     }
-
-
-
     void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player") && !isDead)
         {
-            if (!menu.IsPlaying)
-                return;
-
             isDead = true;
-
-            Debug.Log("Player is dead");
-
             menu.GameOver("YOU DIED");
         }
     }
