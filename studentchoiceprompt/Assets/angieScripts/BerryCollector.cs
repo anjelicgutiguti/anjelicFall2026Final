@@ -16,12 +16,6 @@ public class BerryCollector : MonoBehaviour
     void Update()
     {
 
-        Debug.Log(berryCount);
-
-        if (Input.GetKey(KeyCode.E)) 
-        {
-            PlayerPickup();
-        }
     }
 
     public void PlayerPickup()

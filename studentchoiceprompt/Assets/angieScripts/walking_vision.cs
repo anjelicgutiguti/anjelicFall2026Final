@@ -9,6 +9,9 @@ public class walking_vision : MonoBehaviour
 
     public Rigidbody rb;
     public BerryCollector bc;
+    public Animator anim;
+    public Transform cameraTarget;
+    public float mouseSensitivity = 5f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -16,22 +19,28 @@ public class walking_vision : MonoBehaviour
         rb = GetComponent<Rigidbody>();
         bc = GetComponent<BerryCollector>();
         bc.berryCount = 10;
-        Cursor.lockState = CursorLockMode.Locked;
-        
+ 
     }
+    
 
     // Update is called once per frame
     void Update()
     {
         float vert = Input.GetAxis("Vertical") * speed;
         float hori = Input.GetAxis("Horizontal") * speed;
-        rb.linearVelocity = new Vector3(hori, 0, vert);
+        Vector3 movement = cameraTarget.forward * vert
+                  + cameraTarget.right * hori;
 
-        Debug.Log(Input.mousePositionDelta);
+        rb.linearVelocity = new Vector3(movement.x, rb.linearVelocity.y,movement.z);
+          
+        float mouseX = Input.GetAxis("Mouse X") * mouseSensitivity;
 
-        float storedY = transform.rotation.eulerAngles.y + Input.mousePositionDelta.x;
-        float storedX = transform.rotation.eulerAngles.x + Input.mousePositionDelta.y;
+        cameraTarget.Rotate(0f, mouseX, 0f, Space.World);
+        anim.transform.rotation = Quaternion.Euler(0f,cameraTarget.eulerAngles.y, 0f);
+   
+        anim.SetFloat("Blend", new Vector2(hori, vert).magnitude); 
 
+       
     }
 
     

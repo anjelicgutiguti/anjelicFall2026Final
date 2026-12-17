@@ -1,5 +1,6 @@
 using JetBrains.Annotations;
 using TMPro;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.SocialPlatforms.Impl;
 
@@ -11,8 +12,8 @@ public class timertext : MonoBehaviour
     public TextMeshProUGUI berrycountText;
     public GameObject myPlayer;
     public BerryCollector bc;
-    public berry berry; 
-
+    public berry berry;
+    public GameMenu menu;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -27,15 +28,22 @@ public class timertext : MonoBehaviour
         berrycountText.text = score.ToString("0"); 
         timeText.text = gameTimer.ToString("0.00");
 
+        if (score >= bc.maxBerry)
+        {
+            menu.Victory();
+            return;
+        }
         if (gameTimer > 0)
         { 
             gameTimer -= Time.deltaTime;
             if (gameTimer <= 0)
             {
                 myPlayer.SetActive(false);
-                Debug.Log("GAME OVER");
+         
             }
         }
+
+        
     }
 
     public void AddScore(float amount) 
