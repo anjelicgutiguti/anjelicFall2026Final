@@ -10,7 +10,7 @@ The berries aren't spawning on all the bushes, and not all my trees are solid an
 What can you do differently next time?
 Be on time. And plan more thoroughly
 
-
+------------
 
 
 FIXED/CHANGED CAMERA 
